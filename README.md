@@ -80,7 +80,7 @@ See [TEMPLATE_GUIDE.md](TEMPLATE_GUIDE.md) for detailed instructions.
 
 ```hcl
 module "route53_health_check" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-route53-health-check-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-route53-health-check-aws.git?ref=v1.1.0"
 
   # tf-label identity (required for deterministic naming)
   namespace = "eg"
@@ -98,7 +98,7 @@ Disable the module without removing the block:
 
 ```hcl
 module "route53_health_check" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-route53-health-check-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-route53-health-check-aws.git?ref=v1.1.0"
 
   enabled   = false
   namespace = "eg"
